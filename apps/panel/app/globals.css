@@ -1,0 +1,285 @@
+@config "../tailwind.config.mjs";
+@import "tailwindcss";
+@source "../../../libs/uikit/src/";
+@import "@nargold/uikit/styles/globals.css";
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  :root {
+    /* iOS notch / home-indicator insets. 0px everywhere else, and 0px on iOS too
+       unless the viewport meta carries `viewport-fit=cover` (see app/layout.tsx). */
+    --safe-area-top: env(safe-area-inset-top, 0px);
+    --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+    /* Top inset the fixed headers (and the spacers that stand in for them) must
+       absorb. While the offline banner is up it pads the inset itself and the
+       headers sit below it, so this collapses to 0px instead of double-padding. */
+    --header-safe-top: max(0px, calc(var(--safe-area-top) - var(--offline-banner-height, 0px)));
+  }
+
+  body {
+    @apply bg-background text-foreground lg:bg-primary-foreground;
+    font-family: var(--font-family, system-ui, sans-serif);
+    /* Published by OfflineBanner while the bar is on screen. 0px when online. */
+    padding-top: var(--offline-banner-height, 0px);
+    transition: padding-top 300ms ease-out;
+  }
+
+  /* Fixed top chrome (headers). Sits under the offline banner; `top-0` would slide it back over the bar. */
+  .app-chrome {
+    top: var(--offline-banner-height, 0px);
+    transition:
+      top 300ms ease-out,
+      padding-top 300ms ease-out;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    body,
+    .app-chrome {
+      transition: none;
+    }
+  }
+
+  /* Language-specific fonts */
+  html[lang="fa"] body {
+    font-family: var(
+      --font-iran-yekan-x-fa-num,
+      "IRANYekanXFaNum",
+      "Tahoma",
+      system-ui,
+      sans-serif
+    );
+  }
+
+  html.locale-en body {
+    font-family: var(--font-inter), system-ui, sans-serif;
+  }
+
+  /* RTL Support */
+  [dir="rtl"] {
+    direction: rtl;
+  }
+
+  [dir="ltr"] {
+    direction: ltr;
+  }
+
+  /* RTL text alignment utilities */
+  [dir="rtl"] .rtl\:text-right {
+    text-align: right;
+  }
+
+  [dir="ltr"] .ltr\:text-left {
+    text-align: left;
+  }
+}
+
+/* While a Radix dialog/drawer is open, react-remove-scroll injects an unlayered
+   `body[data-scroll-locked] { padding-top: 0 }`, which beats the layered body
+   padding above and slides the page under the offline banner. Unlayered and more
+   specific, so the banner offset survives scroll locking. */
+html body[data-scroll-locked] {
+  padding-top: var(--offline-banner-height, 0px);
+}
+
+/* Dashboard banner swiper pagination */
+.dashboard-banner-swiper .swiper-pagination {
+  position: relative;
+  margin-top: 12px;
+}
+
+.dashboard-banner-swiper .swiper-pagination-bullet {
+  width: 4px;
+  height: 4px;
+  background: var(--muted-foreground);
+  opacity: 0.4;
+  border-radius: 9999px;
+  transition: all 0.2s;
+}
+
+.dashboard-banner-swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: var(--primary);
+}
+
+/* hide-scroll */
+.hide-scroll {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.hide-scroll::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* custom-scroll */
+.custom-scroll::-webkit-scrollbar {
+  width: 4px !important;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #b4b2a94b !important;
+  border-radius: 99px !important;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #888780 !important;
+}
+.custom-scroll::-webkit-scrollbar-button {
+  display: none !important;
+}
+
+/* Biometric login mark: face-scan and fingerprint draw on, then crossfade.
+   Ported from scan-fingerprint-loop.svg. Stroke is currentColor. */
+.biometric-scan-loop .bio-path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: var(--len);
+}
+
+.biometric-scan-loop .bio-face-group,
+.biometric-scan-loop .bio-fp-group {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+.biometric-scan-loop .bio-face-group {
+  animation: bio-face-group 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.biometric-scan-loop .bio-fp-group {
+  animation: bio-fp-group 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.biometric-scan-loop .bio-face-path {
+  animation: bio-draw-face 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.biometric-scan-loop .bio-fp-path {
+  animation: bio-draw-fp 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes bio-face-group {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+  4% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  46% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  54% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  96% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+}
+
+@keyframes bio-fp-group {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+  4% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  46% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  54% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  96% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+}
+
+@keyframes bio-draw-face {
+  0% {
+    stroke-dashoffset: var(--len);
+  }
+  4% {
+    stroke-dashoffset: var(--len);
+  }
+  26% {
+    stroke-dashoffset: 0;
+  }
+  54% {
+    stroke-dashoffset: 0;
+  }
+  55% {
+    stroke-dashoffset: var(--len);
+  }
+  100% {
+    stroke-dashoffset: var(--len);
+  }
+}
+
+@keyframes bio-draw-fp {
+  0% {
+    stroke-dashoffset: var(--len);
+  }
+  1% {
+    stroke-dashoffset: var(--len);
+  }
+  46% {
+    stroke-dashoffset: var(--len);
+  }
+  50% {
+    stroke-dashoffset: var(--len);
+  }
+  70% {
+    stroke-dashoffset: 0;
+  }
+  96% {
+    stroke-dashoffset: 0;
+  }
+  99% {
+    stroke-dashoffset: var(--len);
+  }
+  100% {
+    stroke-dashoffset: var(--len);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .biometric-scan-loop .bio-face-group {
+    display: none;
+  }
+
+  .biometric-scan-loop .bio-fp-group,
+  .biometric-scan-loop .bio-fp-path {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .biometric-scan-loop .bio-fp-path {
+    stroke-dashoffset: 0;
+  }
+}

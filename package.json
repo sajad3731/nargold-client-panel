@@ -1,0 +1,59 @@
+{
+  "name": "nargold",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:https": "turbo run dev:https",
+    "lint": "eslint . --cache --cache-strategy content --max-warnings 0",
+    "lint:fix": "pnpm lint --fix",
+    "lint:prune": "eslint . --prune-suppressions",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typegen": "turbo run typegen",
+    "type-check": "turbo run type-check",
+    "check": "pnpm format:check && pnpm lint && pnpm type-check",
+    "prepare": "husky",
+    "storybook": "pnpm --filter @nargold/uikit storybook",
+    "storybook:build": "pnpm --filter @nargold/uikit build-storybook",
+    "mobile": "pnpm --filter @nargold/mobile start",
+    "mobile:ios": "pnpm --filter @nargold/mobile ios",
+    "mobile:android": "pnpm --filter @nargold/mobile android",
+    "mobile:prebuild": "pnpm --filter @nargold/mobile prebuild",
+    "generate:api": "pnpm --filter @nargold/data generate"
+  },
+  "devDependencies": {
+    "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
+    "@eslint/js": "^9.39.5",
+    "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
+    "@turbo/gen": "^1.11.0",
+    "baseline-browser-mapping": "^2.10.43",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.3.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-storybook": "~10.1.4",
+    "globals": "^16.4.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.9.9",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "turbo": "^1.11.0",
+    "typescript": "^5.3.3",
+    "typescript-eslint": "^8.64.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=20.17.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "react-is": "19.3.1",
+      "react-server-dom-webpack": "19.3.1",
+      "vite@>=7": "8.4.6"
+    }
+  }
+}

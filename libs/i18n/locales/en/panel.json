@@ -1,0 +1,401 @@
+{
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {{name}}!",
+    "overview": "Overview",
+    "recentActivity": "Recent Activity",
+    "stats": {
+      "totalUsers": "Total Users",
+      "activeProjects": "Active Projects",
+      "pendingTasks": "Pending Tasks",
+      "completedTasks": "Completed Tasks"
+    }
+  },
+  "sidebar": {
+    "home": "Home",
+    "projects": "Projects",
+    "tasks": "Tasks",
+    "calendar": "Calendar",
+    "messages": "Messages",
+    "reports": "Reports",
+    "team": "Team",
+    "settings": "Settings",
+    "help": "Help & Support"
+  },
+  "projects": {
+    "title": "Projects",
+    "create": "Create Project",
+    "edit": "Edit Project",
+    "delete": "Delete Project",
+    "status": {
+      "active": "Active",
+      "completed": "Completed",
+      "onHold": "On Hold",
+      "cancelled": "Cancelled"
+    },
+    "fields": {
+      "name": "Project Name",
+      "description": "Description",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "members": "Team Members",
+      "priority": "Priority"
+    }
+  },
+  "tasks": {
+    "title": "Tasks",
+    "create": "Create Task",
+    "edit": "Edit Task",
+    "delete": "Delete Task",
+    "assignTo": "Assign To",
+    "dueDate": "Due Date",
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "status": {
+      "todo": "To Do",
+      "inProgress": "In Progress",
+      "review": "In Review",
+      "done": "Done"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit Profile",
+    "personalInfo": "Personal Information",
+    "security": "Security",
+    "notifications": "Notification Preferences",
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "avatar": "Profile Picture",
+      "bio": "Bio"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "appearance": "Appearance",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "language": "Language",
+    "timezone": "Timezone"
+  },
+  "messages": {
+    "title": "Messages",
+    "inbox": "Inbox",
+    "sent": "Sent",
+    "drafts": "Drafts",
+    "compose": "Compose",
+    "noMessages": "No messages yet"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all as read",
+    "clearAll": "Clear all",
+    "noNotifications": "No new notifications"
+  },
+  "signup": {
+    "title": "Sign Up",
+    "subtitle": "Create your Nargold account",
+    "phoneNumber": "Phone Number",
+    "phoneNumberPlaceholder": "09xxxxxxxx",
+    "phoneNumberError": "Please enter a valid phone number.",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "passwordRequirements": {
+      "minLength": "At least 8 characters",
+      "hasUpperLower": "Contains at least one number and uppercase/lowercase letters",
+      "hasSpecial": "At least one special character (e.g., !@#$%?&*)"
+    },
+    "referralCode": {
+      "title": "Have a referral code? (Optional)",
+      "placeholder": "Enter referral code",
+      "invalid": "Invalid referral code.",
+      "invalidFormat": "Invalid referral code format.",
+      "notFound": "Referral code is not valid"
+    },
+    "terms": {
+      "accept": "I have read and understood and accept the terms and conditions.",
+      "link": "Terms and Conditions"
+    },
+    "submit": "Sign Up",
+    "submitting": "Signing up...",
+    "alreadyRegistered": "You have already registered with Nargold. Please log in using the link below.",
+    "loginLink": "Login",
+    "otpError": "The verification code entered is incorrect.",
+    "otpExpired": "The code entered has expired.",
+    "otpTitle": "Enter Verification Code",
+    "otpDescription": "We sent a 6-digit code to",
+    "otpExpiresIn": "Code expires in",
+    "resendOtp": "Resend Code",
+    "resendingOtp": "Sending...",
+    "resendIn": "Resend code in",
+    "editPhoneNumber": "Edit Phone Number",
+    "welcome": "Welcome"
+  },
+  "verification": {
+    "level1": {
+      "onboarding": {
+        "title": "Level 1 Verification",
+        "description": "Complete the information below to continue."
+      },
+      "info": {
+        "title": "Identity Information",
+        "nationalCode": "National ID Code",
+        "nationalCodePlaceholder": "10-digit national code",
+        "birthday": "Date of Birth",
+        "email": "Email",
+        "emailPlaceholder": "example@email.com",
+        "submit": "Submit & Continue",
+        "back": "Back"
+      },
+      "result": {
+        "title": "Under Review",
+        "successTitle": "Information submitted successfully",
+        "successDescription": "Your request is under review. You will be notified of the result."
+      },
+      "pending": {
+        "badge": "Under review",
+        "cardSubtitle": "Under review",
+        "viewStatus": "View status",
+        "sheetTitle": "Verification is under review",
+        "sheetDescription": "This section unlocks once you are approved.",
+        "resultTitle": "Awaiting review",
+        "profileDescription": "Your details were submitted and are being reviewed."
+      }
+    },
+    "level2": {
+      "onboarding": {
+        "title": "Level 2 Verification",
+        "description": "Complete the following steps to verify your identity."
+      },
+      "postal": {
+        "title": "Postal Information",
+        "postalCode": "Postal Code",
+        "postalCodePlaceholder": "10-digit postal code",
+        "homePhone": "Home Phone",
+        "homePhonePlaceholder": "Home phone number",
+        "addressLabel": "Address",
+        "addressExtra": "Additional address details",
+        "addressExtraPlaceholder": "Additional address details (optional)",
+        "next": "Next Step",
+        "back": "Back"
+      },
+      "nationalCard": {
+        "title": "National ID Card Photo",
+        "subtitle": "Sample correct national ID card images",
+        "uploadArea": "Click here to upload or drag and drop file",
+        "chooseAgain": "Choose again",
+        "next": "Next Step",
+        "back": "Back"
+      },
+      "personalImage": {
+        "title": "Personal Photo",
+        "subtitle": "Image guide",
+        "guideTitle": "Image Guide",
+        "guideText1": "Please write the text clearly and legibly.",
+        "guideText2": "Take the photo without hat, glasses, and with appropriate attire.",
+        "guideText3": "The image should be in adequate and clear lighting.",
+        "guideText4": "Allowed formats: JPG, PNG, TIFF.",
+        "guideText5": "Maximum file size is 5 MB.",
+        "gotIt": "Got it",
+        "uploadArea": "Click here to upload or drag and drop file",
+        "chooseAgain": "Choose again",
+        "submit": "Submit",
+        "back": "Back"
+      },
+      "result": {
+        "title": "Under Review",
+        "successTitle": "Verification submitted successfully",
+        "successDescription": "Your documents are under review. You will be notified of the result."
+      }
+    }
+  },
+  "featureForbidden": {
+    "title": "Access unavailable",
+    "description": "Access to {{feature}} is currently unavailable.",
+    "genericFeatureName": "this section",
+    "backToDashboard": "Back to dashboard"
+  },
+  "offline": {
+    "title": "No internet connection",
+    "description": "Check your connection and try again.",
+    "apiUnreachableTitle": "Server unreachable",
+    "apiUnreachableDescription": "You are online, but Nargold's servers did not respond. Try again shortly.",
+    "retry": "Try again",
+    "checking": "Checking connection…",
+    "stillOffline": "Still no connection.",
+    "bannerOffline": "No internet connection",
+    "bannerApiUnreachable": "Nargold's servers are unreachable",
+    "actionUnavailableOffline": "You need an internet connection to do this."
+  },
+  "vpn": {
+    "title": "It looks like a VPN is on",
+    "description": "With a VPN on, the panel may slow down or bank payments may fail. We recommend turning it off and continuing.",
+    "confirm": "Got it"
+  },
+  "pwa": {
+    "dismiss": "Later",
+    "installTitle": "Install the Nargold app",
+    "installDescription": "Add Nargold to your home screen for faster access.",
+    "installAction": "Install",
+    "installIosTitle": "Add to Home Screen",
+    "installIosStep1": "Tap the share button in Safari's bottom toolbar.",
+    "installIosStep2": "Choose “Add to Home Screen”.",
+    "installIosStep3": "Tap “Add” to put Nargold on your home screen.",
+    "installIosDone": "Got it"
+  },
+  "security": {
+    "biometric": {
+      "fingerprint": {
+        "menuTitle": "Fingerprint sign-in",
+        "enableTitle": "Turn on fingerprint sign-in",
+        "enableHint": "Enter your password to turn it on.",
+        "scanningTitle": "Place your finger on the sensor.",
+        "activeTitle": "Fingerprint sign-in is on.",
+        "activeQuestion": "Do you want to turn off fingerprint sign-in?",
+        "disableTitle": "Turn off fingerprint sign-in",
+        "enabledToast": "Fingerprint sign-in is on.",
+        "disabledToast": "Fingerprint sign-in is off.",
+        "credentialInvalid": "Fingerprint sign-in is no longer valid. Sign in, then turn it on again."
+      },
+      "face": {
+        "menuTitle": "Face sign-in",
+        "enableTitle": "Turn on face sign-in",
+        "enableHint": "Enter your password to turn it on.",
+        "scanningTitle": "Scanning your face...",
+        "activeTitle": "Face sign-in is on.",
+        "activeQuestion": "Do you want to turn off face sign-in?",
+        "disableTitle": "Turn off face sign-in",
+        "enabledToast": "Face sign-in is on.",
+        "disabledToast": "Face sign-in is off.",
+        "credentialInvalid": "Face sign-in is no longer valid. Sign in, then turn it on again."
+      },
+      "common": {
+        "promptFailed": "Authentication failed. Try again.",
+        "passwordLabel": "Password",
+        "submit": "Continue",
+        "back": "Back",
+        "disable": "Turn off",
+        "invalidPassword": "Incorrect password.",
+        "failed": "That didn't work. Try again.",
+        "lastMethod": "You can't turn off your last sign-in method.",
+        "saveFailed": "Couldn't save on this device. Try again.",
+        "notEnrolled": "Set up a fingerprint or face in your device settings first.",
+        "active": "On",
+        "activate": "Turn on",
+        "loginFailed": "Sign-in failed. Try again.",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "enableFailed": "Couldn't turn it on. Try again.",
+        "unsupported": "This device doesn't support it, or no fingerprint or face is set up."
+      }
+    },
+    "passkey": {
+      "menuTitle": "Sign in with a passkey",
+      "pageTitle": "Passkeys",
+      "intro": "Sign in with your fingerprint, face or screen lock instead of typing a password.",
+      "hero": {
+        "title": "Faster, safer sign-in",
+        "description": "A passkey is created on your own device and replaces typing your password.",
+        "biometricTitle": "Fingerprint or face",
+        "biometricDescription": "The same lock you use to open your phone or laptop.",
+        "phishingTitle": "Phishing-resistant",
+        "phishingDescription": "It only works on Nargold and is useless on fake sites.",
+        "fastTitle": "No password to type",
+        "fastDescription": "Sign in with one touch; nothing to remember.",
+        "cta": "Create a passkey",
+        "hint": "About 30 seconds; only your account password is needed."
+      },
+      "add": "Add another passkey",
+      "loadFailed": "Could not load your passkeys.",
+      "retry": "Try again",
+      "unsupportedTitle": "This browser does not support passkeys",
+      "unsupportedDescription": "Use a recent Safari, Chrome or Edge on a device with a screen lock.",
+      "unnamed": "Passkey",
+      "createdAt": "Added",
+      "lastUsedAt": "Last used",
+      "neverUsed": "Not used yet",
+      "thisDevice": "This device",
+      "remove": "Remove",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "enroll": {
+        "title": "Create a passkey",
+        "reason": "To keep your account safe, enter your password.",
+        "passwordLabel": "Account password",
+        "deviceNameLabel": "Device name",
+        "editName": "Edit",
+        "submit": "Continue",
+        "promptTitle": "Confirm your browser's request",
+        "promptHint": "Use your fingerprint, face or device screen lock.",
+        "finishing": "Saving your passkey…",
+        "cancelled": "Confirmation was cancelled. Try again whenever you're ready.",
+        "retry": "Try again",
+        "successTitle": "Passkey created",
+        "successDescription": "From now on, sign in on this device with “Sign in with passkey”.",
+        "done": "Got it",
+        "failed": "Could not create the passkey. Try again.",
+        "invalidPassword": "Incorrect password.",
+        "alreadyRegistered": "This device already has a passkey for your account.",
+        "showList": "View saved passkeys",
+        "disabled": "Creating passkeys is turned off for now.",
+        "unsupported": "Your browser or device does not support passkeys.",
+        "stepPassword": "Password",
+        "stepConfirm": "Device check",
+        "stepDone": "Done",
+        "stepLabel": "Step {current} of {total}",
+        "successHint": "You can remove it from this page any time.",
+        "replace": "Replace this device's passkey",
+        "replaceHint": "The new passkey takes the old one's place on the device, and the old one is removed from the list.",
+        "replacedTitle": "Passkey replaced"
+      },
+      "revoke": {
+        "title": "Remove passkey",
+        "passwordLabel": "Account password",
+        "confirm": "Remove passkey",
+        "cancel": "Cancel",
+        "success": "Passkey removed.",
+        "failed": "Could not remove it. Try again.",
+        "invalidPassword": "Incorrect password.",
+        "lastMethod": "You can't remove your last sign-in method.",
+        "consequence": "You won't be able to sign in with this passkey any more.",
+        "removesFromDevice": "It is removed from this device too.",
+        "staysOnDevice": "It stays on the device; remove it in the device settings too.",
+        "successRemovedFromDevice": "Passkey removed, from this device too.",
+        "howToRemove": [
+          "iPhone / Mac: Settings › Passwords",
+          "Android / Chrome: Google Password Manager",
+          "Windows: Settings › Accounts › Passkeys"
+        ]
+      },
+      "login": {
+        "button": "Sign in with passkey",
+        "quickTitle": "Quick sign-in with passkey",
+        "quickDescription": "This device's passkey",
+        "divider": "or",
+        "dividerPassword": "or use your password",
+        "pending": "Waiting for confirmation…",
+        "failed": "Sign-in failed. Try again.",
+        "invalid": "This passkey is no longer valid. Sign in with your password and create it again.",
+        "disabled": "Passkey sign-in is turned off for now.",
+        "noHintTitle": "No passkey on this device",
+        "noHintDescription": "Sign in with your password first, then create a passkey for this device from Security. Next time, sign in with this button.",
+        "noHintCta": "Sign in with password"
+      },
+      "nudge": {
+        "title": "Sign in with a passkey next time",
+        "description": "Create a passkey for this device to sign in with your fingerprint or face instead of a password.",
+        "cta": "Create a passkey",
+        "later": "Later"
+      },
+      "count": "{count} active passkeys"
+    }
+  }
+}

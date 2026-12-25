@@ -1,0 +1,25 @@
+# Prettier 3 already skips everything in .gitignore.
+
+pnpm-lock.yaml
+eslint-suppressions.json
+
+# Generated: Orval client + the backend spec it is built from
+libs/data/api.yaml
+libs/data/src/generated/
+
+# Stale tsc output committed next to the i18n sources
+libs/i18n/src/**/*.js
+libs/i18n/src/**/*.jsx
+libs/i18n/src/**/*.d.ts
+libs/i18n/src/**/*.map
+
+apps/*/public/
+
+# Rewritten by `next dev`
+**/AGENTS.md
+
+# Claude Code agent worktrees: full copies of the repo
+.claude/
+
+# corepack
+.corepack

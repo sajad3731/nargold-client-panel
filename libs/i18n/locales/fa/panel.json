@@ -1,0 +1,401 @@
+{
+  "dashboard": {
+    "title": "داشبورد",
+    "welcome": "خوش آمدید، {{name}}!",
+    "overview": "نمای کلی",
+    "recentActivity": "فعالیت‌های اخیر",
+    "stats": {
+      "totalUsers": "کل کاربران",
+      "activeProjects": "پروژه‌های فعال",
+      "pendingTasks": "وظایف در انتظار",
+      "completedTasks": "وظایف تکمیل‌شده"
+    }
+  },
+  "sidebar": {
+    "home": "صفحه اصلی",
+    "projects": "پروژه‌ها",
+    "tasks": "وظایف",
+    "calendar": "تقویم",
+    "messages": "پیام‌ها",
+    "reports": "گزارش‌ها",
+    "team": "تیم",
+    "settings": "تنظیمات",
+    "help": "راهنما و پشتیبانی"
+  },
+  "projects": {
+    "title": "پروژه‌ها",
+    "create": "ایجاد پروژه",
+    "edit": "ویرایش پروژه",
+    "delete": "حذف پروژه",
+    "status": {
+      "active": "فعال",
+      "completed": "تکمیل‌شده",
+      "onHold": "متوقف",
+      "cancelled": "لغو شده"
+    },
+    "fields": {
+      "name": "نام پروژه",
+      "description": "توضیحات",
+      "startDate": "تاریخ شروع",
+      "endDate": "تاریخ پایان",
+      "members": "اعضای تیم",
+      "priority": "اولویت"
+    }
+  },
+  "tasks": {
+    "title": "وظایف",
+    "create": "ایجاد وظیفه",
+    "edit": "ویرایش وظیفه",
+    "delete": "حذف وظیفه",
+    "assignTo": "واگذاری به",
+    "dueDate": "موعد مقرر",
+    "priority": {
+      "low": "کم",
+      "medium": "متوسط",
+      "high": "زیاد",
+      "urgent": "فوری"
+    },
+    "status": {
+      "todo": "برای انجام",
+      "inProgress": "در حال انجام",
+      "review": "در حال بررسی",
+      "done": "انجام شده"
+    }
+  },
+  "profile": {
+    "title": "پروفایل",
+    "edit": "ویرایش پروفایل",
+    "personalInfo": "اطلاعات شخصی",
+    "security": "امنیت",
+    "notifications": "تنظیمات اعلان‌ها",
+    "fields": {
+      "firstName": "نام",
+      "lastName": "نام خانوادگی",
+      "email": "ایمیل",
+      "phone": "شماره تلفن",
+      "avatar": "تصویر پروفایل",
+      "bio": "بیوگرافی"
+    }
+  },
+  "settings": {
+    "title": "تنظیمات",
+    "general": "عمومی",
+    "appearance": "ظاهر",
+    "notifications": "اعلان‌ها",
+    "privacy": "حریم خصوصی",
+    "language": "زبان",
+    "timezone": "منطقه زمانی"
+  },
+  "messages": {
+    "title": "پیام‌ها",
+    "inbox": "صندوق ورودی",
+    "sent": "ارسال شده",
+    "drafts": "پیش‌نویس‌ها",
+    "compose": "نوشتن پیام",
+    "noMessages": "هنوز پیامی وجود ندارد"
+  },
+  "notifications": {
+    "title": "اعلان‌ها",
+    "markAllRead": "علامت‌گذاری همه به عنوان خوانده شده",
+    "clearAll": "پاک کردن همه",
+    "noNotifications": "اعلان جدیدی وجود ندارد"
+  },
+  "signup": {
+    "title": "ثبت نام",
+    "subtitle": "در صرافی نارگلد ثبت نام کنید",
+    "phoneNumber": "شماره موبایل",
+    "phoneNumberPlaceholder": "09xxxxxxxx",
+    "phoneNumberError": "لطفا شماره همراه را به صورت صحیح وارد کنید.",
+    "password": "رمز عبور",
+    "passwordPlaceholder": "رمز عبور خود را اینجا وارد کنید.",
+    "passwordRequirements": {
+      "minLength": "حداقل 8 کاراکتر",
+      "hasUpperLower": "حاوی حداقل یک عدد و حروف کوچک و بزرگ انگلیسی",
+      "hasSpecial": "حداقل یک کاراکتر ویژه (مثلا: !@#$%؟&*)"
+    },
+    "referralCode": {
+      "title": "کد دعوت دارید؟ (اختیاری)",
+      "placeholder": "کد معرف را وارد کنید",
+      "invalid": "کد معرف معتبر نیست.",
+      "invalidFormat": "کد معرف معتبر نیست.",
+      "notFound": "کد معرف صحیح نیست"
+    },
+    "terms": {
+      "accept": "تعهدنامه را خوانده‌ام و متوجه شده‌ام و قبول دارم.",
+      "link": "قوانین و مقررات"
+    },
+    "submit": "ثبت نام",
+    "submitting": "در حال ثبت نام...",
+    "alreadyRegistered": "کاربر گرامی شما قبلا در صرافی نارگلد ثبت نام کرده اید لطفا از طریق لینک زیر وارد شوید.",
+    "loginLink": "ورود",
+    "otpError": "کد تایید وارد شده اشتباه است.",
+    "otpExpired": "کد وارد شده منقضی شده است.",
+    "otpTitle": "کد تأیید را وارد کنید",
+    "otpDescription": "کد ۶ رقمی ارسال شده به",
+    "otpExpiresIn": "کد در",
+    "resendOtp": "ارسال مجدد کد",
+    "resendingOtp": "در حال ارسال...",
+    "resendIn": "ارسال مجدد در",
+    "editPhoneNumber": "ویرایش شماره موبایل",
+    "welcome": "خوش آمدید"
+  },
+  "verification": {
+    "level1": {
+      "onboarding": {
+        "title": "تأیید هویت سطح یک",
+        "description": "برای ادامه، اطلاعات زیر را تکمیل کنید."
+      },
+      "info": {
+        "title": "اطلاعات هویتی",
+        "nationalCode": "کد ملی",
+        "nationalCodePlaceholder": "کد ملی ۱۰ رقمی",
+        "birthday": "تاریخ تولد",
+        "email": "ایمیل",
+        "emailPlaceholder": "example@email.com",
+        "submit": "ثبت و ادامه",
+        "back": "بازگشت"
+      },
+      "result": {
+        "title": "در حال بررسی",
+        "successTitle": "اطلاعات با موفقیت ثبت شد",
+        "successDescription": "درخواست شما در حال بررسی است. نتیجه از طریق اعلان به شما اطلاع‌رسانی می‌شود."
+      },
+      "pending": {
+        "badge": "در حال بررسی",
+        "cardSubtitle": "در حال بررسی",
+        "viewStatus": "مشاهده وضعیت",
+        "sheetTitle": "احراز هویت در حال بررسی است",
+        "sheetDescription": "پس از تأیید، این بخش فعال می‌شود.",
+        "resultTitle": "در انتظار بررسی",
+        "profileDescription": "اطلاعات شما ثبت شد و در حال بررسی است."
+      }
+    },
+    "level2": {
+      "onboarding": {
+        "title": "تأیید هویت سطح دو",
+        "description": "برای تکمیل احراز هویت، مراحل زیر را انجام دهید."
+      },
+      "postal": {
+        "title": "اطلاعات پستی",
+        "postalCode": "کد پستی",
+        "postalCodePlaceholder": "کد پستی ۱۰ رقمی",
+        "homePhone": "تلفن ثابت",
+        "homePhonePlaceholder": "شماره تلفن منزل",
+        "addressLabel": "آدرس",
+        "addressExtra": "توضیحات تکمیلی آدرس",
+        "addressExtraPlaceholder": "توضیحات اضافی آدرس (اختیاری)",
+        "next": "مرحله بعد",
+        "back": "بازگشت"
+      },
+      "nationalCard": {
+        "title": "تصویر کارت ملی",
+        "subtitle": "نمونه تصاویر صحیح کارت ملی",
+        "uploadArea": "برای آپلود تصویر اینجا کلیک کنید یا فایل را بکشید و رها کنید",
+        "chooseAgain": "انتخاب مجدد",
+        "next": "مرحله بعد",
+        "back": "بازگشت"
+      },
+      "personalImage": {
+        "title": "تصویر شخصی",
+        "subtitle": "راهنمای تصویر",
+        "guideTitle": "راهنمای تصویر",
+        "guideText1": "لطفا متن را به صورت واضح و خوانا بنویسید.",
+        "guideText2": "بدون کلاه، عینک و با پوشش مناسب عکس بگیرید.",
+        "guideText3": "تصویر باید در نور مناسب و شفاف باشد.",
+        "guideText4": "فرمت های مجاز به صورت JPG, PNG, TIFF است.",
+        "guideText5": "حداکثر حجم فایل ارسالی 5 مگابایت است.",
+        "gotIt": "متوجه شدم",
+        "uploadArea": "برای آپلود تصویر اینجا کلیک کنید یا فایل را بکشید و رها کنید",
+        "chooseAgain": "انتخاب مجدد",
+        "submit": "ثبت و ارسال",
+        "back": "بازگشت"
+      },
+      "result": {
+        "title": "در حال بررسی",
+        "successTitle": "احراز هویت با موفقیت ثبت شد",
+        "successDescription": "مدارک شما در حال بررسی است. نتیجه از طریق اعلان به شما اطلاع‌رسانی می‌شود."
+      }
+    }
+  },
+  "featureForbidden": {
+    "title": "دسترسی غیرفعال است",
+    "description": "دسترسی به {{feature}} در حال حاضر امکان‌پذیر نیست.",
+    "genericFeatureName": "این بخش",
+    "backToDashboard": "بازگشت به داشبورد"
+  },
+  "offline": {
+    "title": "اتصال اینترنت برقرار نیست",
+    "description": "اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.",
+    "apiUnreachableTitle": "دسترسی به سرور ممکن نیست",
+    "apiUnreachableDescription": "اینترنت شما متصل است اما دسترسی به سرورهای نارگلد برقرار نشد. کمی بعد دوباره تلاش کنید.",
+    "retry": "تلاش دوباره",
+    "checking": "در حال بررسی اتصال…",
+    "stillOffline": "هنوز اتصال برقرار نیست.",
+    "bannerOffline": "اتصال اینترنت برقرار نیست",
+    "bannerApiUnreachable": "دسترسی به سرور نارگلد برقرار نیست",
+    "actionUnavailableOffline": "برای انجام این عملیات باید به اینترنت متصل باشید."
+  },
+  "vpn": {
+    "title": "به‌نظر می‌رسد فیلترشکن روشن است",
+    "description": "با فیلترشکن روشن، ممکن است پنل کند شود یا در پرداخت بانکی اختلال پیش بیاید. پیشنهاد می‌کنیم آن را خاموش کنید و ادامه دهید.",
+    "confirm": "متوجه شدم"
+  },
+  "pwa": {
+    "dismiss": "بعداً",
+    "installTitle": "نصب اپلیکیشن نارگلد",
+    "installDescription": "نارگلد را روی صفحه اصلی خود نصب کنید تا سریع‌تر به آن دسترسی داشته باشید.",
+    "installAction": "نصب",
+    "installIosTitle": "افزودن به صفحه اصلی",
+    "installIosStep1": "روی دکمه اشتراک‌گذاری در نوار پایین سافاری بزنید.",
+    "installIosStep2": "گزینه «Add to Home Screen» را انتخاب کنید.",
+    "installIosStep3": "روی «Add» بزنید تا نارگلد به صفحه اصلی اضافه شود.",
+    "installIosDone": "متوجه شدم"
+  },
+  "security": {
+    "biometric": {
+      "fingerprint": {
+        "menuTitle": "ورود با اثر انگشت",
+        "enableTitle": "فعال‌سازی ورود با اثر انگشت",
+        "enableHint": "برای فعال‌سازی رمز عبور خود را وارد کنید.",
+        "scanningTitle": "اثر انگشت خود را روی سنسور قرار دهید.",
+        "activeTitle": "ورود با اثر انگشت فعال است.",
+        "activeQuestion": "آیا می‌خواهید ورود با اثر انگشت را غیرفعال کنید؟",
+        "disableTitle": "غیرفعال‌سازی ورود با اثر انگشت",
+        "enabledToast": "ورود با اثر انگشت فعال شد.",
+        "disabledToast": "ورود با اثر انگشت غیرفعال شد.",
+        "credentialInvalid": "ورود با اثر انگشت دیگر معتبر نیست. پس از ورود، آن را دوباره فعال کنید."
+      },
+      "face": {
+        "menuTitle": "ورود با اسکن چهره",
+        "enableTitle": "فعال‌سازی ورود با اسکن چهره",
+        "enableHint": "برای فعال‌سازی رمز عبور خود را وارد کنید.",
+        "scanningTitle": "در حال اسکن چهره...",
+        "activeTitle": "ورود با اسکن چهره فعال است.",
+        "activeQuestion": "آیا می‌خواهید ورود با اسکن چهره را غیرفعال کنید؟",
+        "disableTitle": "غیرفعال‌سازی ورود با اسکن چهره",
+        "enabledToast": "ورود با اسکن چهره فعال شد.",
+        "disabledToast": "ورود با اسکن چهره غیرفعال شد.",
+        "credentialInvalid": "ورود با اسکن چهره دیگر معتبر نیست. پس از ورود، آن را دوباره فعال کنید."
+      },
+      "common": {
+        "promptFailed": "احراز هویت انجام نشد. دوباره تلاش کنید.",
+        "passwordLabel": "رمز عبور",
+        "submit": "ادامه",
+        "back": "بازگشت",
+        "disable": "غیرفعال‌سازی",
+        "invalidPassword": "رمز عبور نادرست است.",
+        "failed": "عملیات انجام نشد. دوباره تلاش کنید.",
+        "lastMethod": "نمی‌توانید آخرین روش ورود را غیرفعال کنید.",
+        "saveFailed": "ذخیره روی دستگاه انجام نشد. دوباره تلاش کنید.",
+        "notEnrolled": "ابتدا اثر انگشت یا چهره را در تنظیمات دستگاه ثبت کنید.",
+        "active": "فعال",
+        "activate": "فعال‌سازی",
+        "loginFailed": "ورود انجام نشد. دوباره تلاش کنید.",
+        "showPassword": "نمایش رمز عبور",
+        "hidePassword": "پنهان کردن رمز عبور",
+        "enableFailed": "فعال‌سازی انجام نشد. دوباره تلاش کنید.",
+        "unsupported": "دستگاه شما از این قابلیت پشتیبانی نمی‌کند یا اثر انگشت یا چهره‌ای ثبت نشده است."
+      }
+    },
+    "passkey": {
+      "menuTitle": "ورود با Passkey",
+      "pageTitle": "Passkeyها",
+      "intro": "با Passkey، بدون تایپ رمز عبور و با اثر انگشت، چهره یا قفل صفحه دستگاه وارد شوید.",
+      "hero": {
+        "title": "ورود سریع‌تر و امن‌تر",
+        "description": "Passkey روی همین دستگاه ساخته می‌شود و جای تایپ رمز عبور را می‌گیرد.",
+        "biometricTitle": "با اثر انگشت یا چهره",
+        "biometricDescription": "همان قفلی که گوشی یا لپ‌تاپ را با آن باز می‌کنید.",
+        "phishingTitle": "مقاوم در برابر فیشینگ",
+        "phishingDescription": "Passkey فقط در نارگلد کار می‌کند و در سایت‌های جعلی بی‌اثر است.",
+        "fastTitle": "بدون تایپ رمز عبور",
+        "fastDescription": "با یک لمس وارد شوید؛ لازم نیست رمز را به خاطر بسپارید.",
+        "cta": "ساخت Passkey",
+        "hint": "حدود ۳۰ ثانیه؛ فقط رمز عبور حساب لازم است."
+      },
+      "add": "افزودن Passkey دیگر",
+      "loadFailed": "فهرست Passkeyها دریافت نشد.",
+      "retry": "تلاش دوباره",
+      "unsupportedTitle": "این مرورگر از Passkey پشتیبانی نمی‌کند",
+      "unsupportedDescription": "از نسخه جدید Safari، Chrome یا Edge روی دستگاهی که قفل صفحه دارد استفاده کنید.",
+      "unnamed": "Passkey",
+      "createdAt": "افزوده‌شده",
+      "lastUsedAt": "آخرین استفاده",
+      "neverUsed": "هنوز استفاده نشده",
+      "thisDevice": "این دستگاه",
+      "remove": "حذف",
+      "showPassword": "نمایش رمز عبور",
+      "hidePassword": "پنهان کردن رمز عبور",
+      "enroll": {
+        "title": "ساخت Passkey",
+        "reason": "برای امنیت حساب، رمز عبور خود را وارد کنید.",
+        "passwordLabel": "رمز عبور حساب",
+        "deviceNameLabel": "نام دستگاه",
+        "editName": "ویرایش",
+        "submit": "ادامه",
+        "promptTitle": "درخواست مرورگر را تأیید کنید",
+        "promptHint": "با اثر انگشت، چهره یا قفل صفحه دستگاه تأیید کنید.",
+        "finishing": "در حال ثبت Passkey…",
+        "cancelled": "تأیید لغو شد. هر وقت آماده بودید دوباره تلاش کنید.",
+        "retry": "تلاش دوباره",
+        "successTitle": "Passkey ساخته شد",
+        "successDescription": "از این پس روی این دستگاه با «ورود با Passkey» وارد شوید.",
+        "done": "متوجه شدم",
+        "failed": "ساخت Passkey انجام نشد. دوباره تلاش کنید.",
+        "invalidPassword": "رمز عبور نادرست است.",
+        "alreadyRegistered": "این دستگاه از قبل برای حساب شما Passkey دارد.",
+        "showList": "مشاهده Passkeyهای ثبت‌شده",
+        "disabled": "ساخت Passkey فعلاً غیرفعال است.",
+        "unsupported": "مرورگر یا دستگاه شما از Passkey پشتیبانی نمی‌کند.",
+        "stepPassword": "رمز عبور",
+        "stepConfirm": "تأیید دستگاه",
+        "stepDone": "انجام شد",
+        "stepLabel": "مرحله {current} از {total}",
+        "successHint": "هر وقت خواستید می‌توانید آن را از همین صفحه حذف کنید.",
+        "replace": "جایگزینی Passkey این دستگاه",
+        "replaceHint": "Passkey جدید جای قبلی را روی دستگاه می‌گیرد و Passkey قبلی از فهرست حذف می‌شود.",
+        "replacedTitle": "Passkey جایگزین شد"
+      },
+      "revoke": {
+        "title": "حذف Passkey",
+        "passwordLabel": "رمز عبور حساب",
+        "confirm": "حذف Passkey",
+        "cancel": "انصراف",
+        "success": "Passkey حذف شد.",
+        "failed": "حذف انجام نشد. دوباره تلاش کنید.",
+        "invalidPassword": "رمز عبور نادرست است.",
+        "lastMethod": "نمی‌توانید آخرین روش ورود را حذف کنید.",
+        "consequence": "دیگر نمی‌توانید با این Passkey وارد شوید.",
+        "removesFromDevice": "از این دستگاه هم پاک می‌شود.",
+        "staysOnDevice": "روی دستگاه باقی می‌ماند؛ آن را از تنظیمات دستگاه هم پاک کنید.",
+        "successRemovedFromDevice": "Passkey حذف شد و از این دستگاه هم پاک شد.",
+        "howToRemove": [
+          "iPhone / Mac: Settings › Passwords",
+          "Android / Chrome: Google Password Manager",
+          "Windows: Settings › Accounts › Passkeys"
+        ]
+      },
+      "login": {
+        "button": "ورود با Passkey",
+        "quickTitle": "ورود سریع با Passkey",
+        "quickDescription": "Passkey این دستگاه",
+        "divider": "یا",
+        "dividerPassword": "یا با رمز عبور",
+        "pending": "در انتظار تأیید…",
+        "failed": "ورود انجام نشد. دوباره تلاش کنید.",
+        "invalid": "Passkey دیگر معتبر نیست. با رمز عبور وارد شوید و دوباره آن را بسازید.",
+        "disabled": "ورود با Passkey فعلاً غیرفعال است.",
+        "noHintTitle": "Passkey روی این دستگاه ثبت نشده",
+        "noHintDescription": "اول با رمز عبور وارد شوید و از بخش امنیت، یک Passkey برای این دستگاه بسازید. از دفعه بعد با همین دکمه وارد می‌شوید.",
+        "noHintCta": "ورود با رمز عبور"
+      },
+      "nudge": {
+        "title": "دفعه بعد با Passkey وارد شوید",
+        "description": "یک Passkey برای این دستگاه بسازید تا بدون تایپ رمز عبور، با اثر انگشت یا چهره وارد شوید.",
+        "cta": "ساخت Passkey",
+        "later": "بعداً"
+      },
+      "count": "{count} Passkey فعال"
+    }
+  }
+}

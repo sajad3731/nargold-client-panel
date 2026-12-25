@@ -1,0 +1,63 @@
+import React, { memo, type ReactNode } from "react";
+
+import { ChevronLeft, cn, pressable } from "@nargold/uikit";
+
+interface Props {
+  icon: ReactNode;
+  title: string;
+  date: string;
+  statusText: string;
+  statusClassName?: string;
+  /** Row identity, handed back to `onSelect` so the callback stays stable. */
+  itemId: string;
+  currencyPersianName?: string | undefined;
+  onSelect: (itemId: string) => void;
+}
+
+const MobileRewardItem = memo(function MobileRewardItem({
+  icon,
+  title,
+  date,
+  statusClassName,
+  statusText,
+  itemId,
+  currencyPersianName,
+  onSelect,
+}: Props) {
+  return (
+    <div
+      className="flex w-full items-center justify-between gap-x-2 border-b border-border py-5 last:border-none"
+      {...pressable(() => onSelect(itemId))}
+    >
+      <div className="flex items-center gap-x-4">
+        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary-foreground">
+          {icon}
+        </div>
+        <div>
+          <div className="text-sm font-semibold text-foreground">{title}</div>
+          <div className="mt-1 text-xs font-medium text-muted-foreground">{date}</div>
+        </div>
+      </div>
+      <div className="flex items-center gap-x-1">
+        <div className="flex flex-col items-center gap-y-1">
+          <div
+            className={cn(
+              "rounded-full text-xs font-medium text-muted-foreground",
+              statusClassName,
+            )}
+          >
+            {statusText}
+          </div>
+          {!!currencyPersianName && (
+            <div className="text-xs font-medium text-foreground opacity-50">
+              {currencyPersianName}
+            </div>
+          )}
+        </div>
+        <ChevronLeft className="h-6 w-6 stroke-1 text-muted-foreground" />
+      </div>
+    </div>
+  );
+});
+
+export default MobileRewardItem;

@@ -1,0 +1,23 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/lib/utils": ["../../libs/uikit/src/lib/utils"],
+      "@/*": ["./*"],
+      "@nargold/uikit": ["../../libs/uikit/src/index.ts"],
+      "@nargold/uikit/chart": ["../../libs/uikit/src/components/ui/chart.tsx"],
+      "@nargold/uikit/calendar": ["../../libs/uikit/src/components/ui/calendar.tsx"],
+      "@nargold/uikit/components/theme-script": [
+        "../../libs/uikit/src/components/theme-script.tsx"
+      ],
+      "@nargold/uikit/*": ["../../libs/uikit/src/*"],
+      "@nargold/data": ["../../libs/data/src"],
+      "@nargold/utils": ["../../libs/utils/src"],
+      "@nargold/i18n": ["../../libs/i18n/src"],
+      "@nargold/i18n/*": ["../../libs/i18n/src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
